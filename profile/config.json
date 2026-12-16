@@ -1,4 +1,24 @@
 {
+  "theme": {
+    "light": {
+      "background": "#F3FCFF",
+      "border": "#BCE5ED",
+      "text": "#082932",
+      "secondary": "#416570",
+      "squares": ["#DDF2F6", "#A0E9F3", "#4AD2E7", "#00A5C7", "#006780"],
+      "portrait": ["#FAFEFF", "#ACEFF8", "#4AD2E7", "#15BCD8", "#00A5C7", "#007E9E", "#00465E"],
+      "shine": "#4AD2E7"
+    },
+    "dark": {
+      "background": "#05151D",
+      "border": "#153B49",
+      "text": "#E7FBFF",
+      "secondary": "#91B7C4",
+      "squares": ["#0B2732", "#074C60", "#007D9B", "#00B8D9", "#45EAFF"],
+      "portrait": ["#C6FAFF", "#83F4FF", "#45EAFF", "#00B8D9", "#007D9B", "#074C60", "#053D50"],
+      "shine": "#C6FAFF"
+    }
+  },
   "username": "phmhienn",
   "name": "HIEN",
   "role": "Full-stack developer building web and AI tools",

@@ -11,10 +11,10 @@ text{font-family:JB,monospace;font-variant-ligatures:none}
 @keyframes flip{0%,84%,100%{opacity:0;transform:scaleX(0)}5%,80%{opacity:1;transform:scaleX(1)}}
 @keyframes drop{0%{opacity:0;transform:translateY(-45px)}3%,80%{opacity:1;transform:none}84%,100%{opacity:0}}
 @keyframes line{0%,84%,100%{transform:scaleY(0)}3%,80%{transform:scaleY(1)}}
-@keyframes shine{0%,84%,100%{opacity:0}4%,11%,19%,80%{opacity:1;fill:#FF5A5E}15%{fill:#FFCEC7}}
+@keyframes shine{0%,84%,100%{opacity:0}4%,11%,19%,80%{opacity:1;fill:#45EAFF}15%{fill:#C6FAFF}}
 @keyframes lit{0%,76%,100%{opacity:0}2%,73%{opacity:1}}
 }
 </style>
-<rect x="1" y="1" width="298" height="92" rx="22" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<g class="flip" style="animation-delay:480ms"><g transform="translate(85 28) scale(1.5833333333333333)"><path fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linejoin="round" d="M2 4h20v16H2z M2 5l10 8L22 5"/></g></g><g class="pop" style="animation-delay:740ms"><text x="140" y="56" font-size="25" fill="#FBF3EC" text-anchor="start">Email</text></g><rect x="273" y="13" width="12" height="12" rx="2.4" fill="#9A1218" class="pop" style="animation-delay:1120ms"/>
+<rect x="1" y="1" width="298" height="92" rx="22" fill="#05151D" stroke="#153B49" stroke-width="2"/>
+<g class="flip" style="animation-delay:480ms"><g transform="translate(85 28) scale(1.5833333333333333)"><path fill="none" stroke="#45EAFF" stroke-width="1.8" stroke-linejoin="round" d="M2 4h20v16H2z M2 5l10 8L22 5"/></g></g><g class="pop" style="animation-delay:740ms"><text x="140" y="56" font-size="25" fill="#E7FBFF" text-anchor="start">Email</text></g><rect x="273" y="13" width="12" height="12" rx="2.4" fill="#007D9B" class="pop" style="animation-delay:1120ms"/>
 </svg>

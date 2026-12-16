@@ -25,10 +25,6 @@ const anim = (delay,kind='pop') => `class="${kind}" style="animation-delay:${Mat
 const group = (content,delay,kind) => `<g ${anim(delay,kind)}>${content}</g>`
 const rect = (x,y,w,h,c,r=3,a='') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}" ${a}/>`
 const box = (x,y,s,c,d,k) => rect(x,y,s,s,c,Math.min(3,s/5),d==null?'':anim(d,k))
-const themes = {
- light: ['#FBF3EC','#EAD3CC','#1E0B0C','#7A5E5A','#F1E2DD','#F7C6BF','#F08A80','#E1141A','#9A0B10'],
- dark:  ['#140A0B','#2E1A1C','#FBF3EC','#A98F8B','#24100F','#5A0D12','#9A1218','#E1141A','#FF5A5E']
-}
 const lines = {
  Java:'M3 11h14v4q0 5-5 5H8q-5 0-5-5z M17 12h2a3 3 0 0 1 0 6h-2M7 8C3 5 11 5 8 2M12 8c-3-3 5-3 2-6',
  LinkedIn:'M3 9h3v12H3z M3 3h3v3H3z M10 9h3v2q8-6 8 3v7h-3v-7q-2-4-5 0v7h-3z',
@@ -45,9 +41,10 @@ function logo(name,x,y,s,c) {
   return `<g transform="translate(${x} ${y}) scale(${s/24})">${body}</g>`
 }
 const files = []
-for (const [theme,[bg,border,ink,muted,empty,pale,mid,red,accent]] of Object.entries(themes)) {
+for (const [theme,palette] of Object.entries(config.theme)) {
   const dark = theme === 'dark'
-  const scale = [empty,pale,mid,red,accent]
+  const {background:bg, border, text:ink, secondary:muted, squares:scale, portrait:shades, shine} = palette
+  const [empty,pale,mid,strong,accent] = scale
   let chars = ''
   function t(x,y,str,size=24,color=ink,anchor='start',width=Infinity) {
     chars += str
@@ -55,7 +52,7 @@ for (const [theme,[bg,border,ink,muted,empty,pale,mid,red,accent]] of Object.ent
     return `<text x="${x}" y="${y}" font-size="${px}" fill="${color}" text-anchor="${anchor}">${esc(str)}</text>`
   }
   const title = (label,live=false,w=1280) =>
-    repeat(4,i=>box(36+i%2*15,31+Math.floor(i/2)*15,12,[red,mid,accent,pale][i],i*90))+
+    repeat(4,i=>box(36+i%2*15,31+Math.floor(i/2)*15,12,[strong,mid,accent,pale][i],i*90))+
     t(82,55,label,29)+ (live && sample?t(w-34,53,'Sample data',18,muted,'end'):'')
   async function card(id,w,h,alt,body,href) {
     const encoded = (await subset(font,[...new Set(chars)].join(''),{targetFormat:'woff2'})).toString('base64')
@@ -73,7 +70,7 @@ text{font-family:JB,monospace;font-variant-ligatures:none}
 @keyframes flip{0%,84%,100%{opacity:0;transform:scaleX(0)}5%,80%{opacity:1;transform:scaleX(1)}}
 @keyframes drop{0%{opacity:0;transform:translateY(-45px)}3%,80%{opacity:1;transform:none}84%,100%{opacity:0}}
 @keyframes line{0%,84%,100%{transform:scaleY(0)}3%,80%{transform:scaleY(1)}}
-@keyframes shine{0%,84%,100%{opacity:0}4%,11%,19%,80%{opacity:1;fill:${accent}}15%{fill:${dark?'#FFCEC7':mid}}}
+@keyframes shine{0%,84%,100%{opacity:0}4%,11%,19%,80%{opacity:1;fill:${accent}}15%{fill:${shine}}}
 @keyframes lit{0%,76%,100%{opacity:0}2%,73%{opacity:1}}
 }
 </style>
@@ -84,8 +81,6 @@ ${body}
     if (!dark) files.push({id,w,alt,href})
   }
 
-  const shades = dark ? ['#460D10',pale,mid,red,accent,'#FF9289','#FFD1C7'] : ['#FFF9F3','#F9CCC3','#F08A80','#E85550',red,'#B90D13','#790A10']
-  if (dark) shades.reverse()
   const portrait = repeat(1600,i=>{
     const [r,g,b] = pixels.subarray(i*3,i*3+3)
     const backdrop = Math.hypot(r-pixels[0],g-pixels[1],b-pixels[2]) < 85
@@ -136,7 +131,7 @@ ${body}
     }).join(''))
 
   const lang = shares(data.languages)
-  const colors = [accent,red,mid,pale,muted,ink]
+  const colors = [accent,strong,mid,pale,muted,ink]
   const cells = lang.flatMap((row,i)=>Array(row.count).fill(colors[i]))
   await card('languages',630,392,label+(lang.map(r=>r.name+' '+r.count+'%').join(', ')||'No language data'),
     title('Languages',true,630)+repeat(100,i=>box(36+i%10*27,91+Math.floor(i/10)*27,23,cells[i]||empty,i*17))+
