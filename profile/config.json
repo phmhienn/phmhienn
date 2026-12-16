@@ -1,0 +1,43 @@
+{
+  "username": "phmhienn",
+  "name": "HIEN",
+  "role": "Full-stack developer building web and AI tools",
+  "location": "Hanoi, Vietnam",
+  "photo": { "file": "avatar.jpg", "crop": { "left": 101, "top": 32, "width": 260, "height": 260 } },
+  "about": [
+    ["Build PulseLab for focus and sleep studies", "Dec 2026"],
+    ["Learn to track objects in 3D video", "Dec 2026"],
+    ["Create a pipeline for automated quality checks", "Nov 2026"],
+    ["Start my GitHub profile README", "Dec 2024"]
+  ],
+  "stack": ["Python", "Java", "JavaScript", "TypeScript", "C++", "HTML", "CSS", "MySQL",
+            "React", "Node.js", "Spring Boot", "Tailwind", "Android", "Docker", "Nginx", "GitHub"],
+  "projects": [
+    {
+      "name": "InternInsight", "link": "https://github.com/phmhienn/InternInsight",
+      "description": "PulseLab tracks sleep and focus, checks CSV files and analyzes study sessions.",
+      "language": "Python", "tags": ["Research", "Docker"]
+    },
+    {
+      "name": "smarttable", "link": "https://github.com/phmhienn/smarttable",
+      "description": "Diners can check predicted table availability and book a restaurant.",
+      "language": "TypeScript", "tags": ["React", "AI", "Booking"]
+    },
+    {
+      "name": "LaptopShop", "link": "https://github.com/phmhienn/LaptopShop",
+      "description": "An Android store for laptops connects to a Spring Boot API and MySQL.",
+      "language": "Java", "tags": ["Android", "Spring Boot", "MySQL"]
+    },
+    {
+      "name": "figure_store", "link": "https://github.com/phmhienn/figure_store",
+      "description": "An anime figure shop handles preorders, order tracking and sales reports.",
+      "language": "JavaScript", "tags": ["E-commerce", "Analytics"]
+    }
+  ],
+  "links": {
+    "Instagram": "https://www.instagram.com/hienpham.02.02/",
+    "GitHub": "https://github.com/phmhienn",
+    "LinkedIn": "https://www.linkedin.com/in/hienphamuia/",
+    "Email": "mailto:hienphamtm74@gmail.com"
+  }
+}
