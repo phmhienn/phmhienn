@@ -4,9 +4,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Python, Java, JavaScript, TypeScript, C++, HTML, CSS, MySQL, React, Node.js, Spring Boot, Tailwind, Android, Docker, Nginx, GitHub"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commits: 123, PRs: 6, Issues: 0, Stars: 4, Repos: 63"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="HTML 63%, Java 17%, JavaScript 6%, Python 5%, TypeScript 5%, Other 4%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commits: 124, PRs: 6, Issues: 0, Stars: 4, Repos: 63"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="HTML 63%, Java 17%, JavaScript 6%, Python 5%, TypeScript 5%, Other 4%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions 164 (2025-12-14 / 2026-12-16), Current streak 3 (2026-12-14 / 2026-12-16), Longest streak 7 (2026-04-12 / 2026-04-18)"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions 165 (2025-12-14 / 2026-12-16), Current streak 3 (2026-12-14 / 2026-12-16), Longest streak 7 (2026-04-12 / 2026-04-18)"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Selected projects"></picture></p>
 
